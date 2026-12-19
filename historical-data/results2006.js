@@ -2,6 +2,10 @@
 // STRUCTURE (draw lines, seeds, wrestle-ins, byes, crossovers) and COMPLETED RESULTS: WrestlingStats 2006 compiled bracket -- ACCEPTED FALLBACK, NOT an official NCAA source.
 // Gaps/defects in the print supplied from the NCAA Records Book (official text). Bout numbers: internal keys (2010 scheme; wrestle-in k = base + 1000k), not printed.
 // Per-bout provenance: results2006-provenance.js
+// Dec 2026 correction: tech-fall time(s) printed by the source as "0:00" (placeholder) replaced with the time from a contemporary results
+// source: 125:26 TF 18-1 5:32 (NCAA News, "Cowboys assert mat dominance when it counts -- again" (Mar 27 2006)); 165:106 TF 25-8 6:15 (NCAA News, "Cowboys assert mat dominance when it counts -- again" (Mar 27 2006)).
+// Dec 2026 correction: names printed "Last, First" (or "Last. First") on the source's wrestle-in pages normalized to "First Last":
+// Borges. Cory -> Cory Borges.
 const resultData = [
   {
     "round": "Prelims",
@@ -219,9 +223,9 @@ const resultData = [
     "bout": 26,
     "winner": "Sam Hazewinkel",
     "winner_school": "Oklahoma",
-    "loser": "Borges. Cory",
+    "loser": "Cory Borges",
     "loser_school": "Fresno State",
-    "result": "TF 18-1 0:00"
+    "result": "TF 18-1 5:32"
   },
   {
     "round": "ChampR1",
@@ -981,7 +985,7 @@ const resultData = [
     "winner_school": "Oklahoma State",
     "loser": "Brian Busby",
     "loser_school": "CSU Bakersfield",
-    "result": "TF 25-8 0:00"
+    "result": "TF 25-8 6:15"
   },
   {
     "round": "ChampR1",
@@ -1747,7 +1751,7 @@ const resultData = [
     "round": "ConsR1",
     "weight": "125",
     "bout": 189,
-    "winner": "Borges. Cory",
+    "winner": "Cory Borges",
     "winner_school": "Fresno State",
     "loser": "Chris Clarke",
     "loser_school": "Slippery Rock",
@@ -3209,7 +3213,7 @@ const resultData = [
     "bout": 341,
     "winner": "Tanner Gardner",
     "winner_school": "Stanford",
-    "loser": "Borges. Cory",
+    "loser": "Cory Borges",
     "loser_school": "Fresno State",
     "result": "MD 12-2"
   },

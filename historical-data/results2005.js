@@ -2,6 +2,8 @@
 // STRUCTURE (draw lines, seeds, wrestle-ins, byes, crossovers) and COMPLETED RESULTS: WrestlingStats 2005 compiled bracket -- ACCEPTED FALLBACK, NOT an official NCAA source.
 // Gaps/defects in the print supplied from the NCAA Records Book (official text). Bout numbers: internal keys (2010 scheme; wrestle-in k = base + 1000k), not printed.
 // Per-bout provenance: results2005-provenance.js
+// Dec 2026 correction: tech-fall time(s) printed by the source as "0:00" (placeholder) replaced with the time from a contemporary results
+// source: 141:512 TF 23-8 7:00 (NCAA News, "Dominant performance puts Cowboys in wrestling saddle" (Mar 28 2005)).
 const resultData = [
   {
     "round": "Prelims",
@@ -5021,7 +5023,7 @@ const resultData = [
     "winner_school": "Lehigh",
     "loser": "Don Fisch",
     "loser_school": "Rider",
-    "result": "TF 23-8 0:00"
+    "result": "TF 23-8 7:00"
   },
   {
     "round": "ConsR4",

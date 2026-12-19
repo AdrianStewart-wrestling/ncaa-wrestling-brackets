@@ -2,6 +2,8 @@
 // STRUCTURE (draw lines, seeds, wrestle-ins, byes, crossovers) and COMPLETED RESULTS: WrestlingStats 2001 compiled bracket -- ACCEPTED FALLBACK, NOT an official NCAA source.
 // Gaps/defects in the print supplied from the NCAA Records Book (official text). Bout numbers: internal keys (2010 scheme; wrestle-in k = base + 1000k), not printed.
 // Per-bout provenance: results2001-provenance.js
+// Dec 2026 correction: names printed "Last, First" (or "Last. First") on the source's wrestle-in pages normalized to "First Last":
+// Navarro, Nathan -> Nathan Navarro; Waldron, Tom -> Tom Waldron; Papadatos, Dennis -> Dennis Papadatos; Pennell, Jed -> Jed Pennell; Hieber, Ryan -> Ryan Hieber; Tyner, David -> David Tyner; McCormack, Trap -> Trap McCormack; Hart, Jeremy -> Jeremy Hart; Fronhofer, Carl -> Carl Fronhofer; Bonfiglio, Ryan -> Ryan Bonfiglio; Parker, Greg -> Greg Parker; Eynon, Greg -> Greg Eynon; Schaefer, Greg -> Greg Schaefer; Boccia, P.J. -> P.J. Boccia.
 const resultData = [
   {
     "round": "Prelims",
@@ -9,7 +11,7 @@ const resultData = [
     "bout": 1,
     "winner": "Eric Dunmire",
     "winner_school": "Northern Iowa",
-    "loser": "Navarro, Nathan",
+    "loser": "Nathan Navarro",
     "loser_school": "Oregon State",
     "result": "Dec 6-5"
   },
@@ -19,7 +21,7 @@ const resultData = [
     "bout": 3,
     "winner": "Jason DeBruin",
     "winner_school": "Hofstra",
-    "loser": "Waldron, Tom",
+    "loser": "Tom Waldron",
     "loser_school": "Cornell",
     "result": "Dec 5-1"
   },
@@ -29,7 +31,7 @@ const resultData = [
     "bout": 5,
     "winner": "Ed Hockenberry",
     "winner_school": "Bloomsburg",
-    "loser": "Papadatos, Dennis",
+    "loser": "Dennis Papadatos",
     "loser_school": "Hofstra",
     "result": "TF 18-3 7:00"
   },
@@ -39,7 +41,7 @@ const resultData = [
     "bout": 6,
     "winner": "Pat O'Donnell",
     "winner_school": "Harvard",
-    "loser": "Pennell, Jed",
+    "loser": "Jed Pennell",
     "loser_school": "Oregon State",
     "result": "Dec 6-4"
   },
@@ -49,7 +51,7 @@ const resultData = [
     "bout": 7,
     "winner": "Everett Bell",
     "winner_school": "Seton Hall",
-    "loser": "Hieber, Ryan",
+    "loser": "Ryan Hieber",
     "loser_school": "Ohio State",
     "result": "Fall 1:41"
   },
@@ -59,7 +61,7 @@ const resultData = [
     "bout": 9,
     "winner": "David Shunamon",
     "winner_school": "Edinboro",
-    "loser": "Tyner, David",
+    "loser": "David Tyner",
     "loser_school": "Chattanooga",
     "result": "MD 17-5"
   },
@@ -1617,7 +1619,7 @@ const resultData = [
     "round": "ConsPrelims",
     "weight": "125",
     "bout": 171,
-    "winner": "McCormack, Trap",
+    "winner": "Trap McCormack",
     "winner_school": "Lock Haven",
     "loser": "Jacob Gray",
     "loser_school": "Edinboro",
@@ -1629,7 +1631,7 @@ const resultData = [
     "bout": 173,
     "winner": "Frank Edgar",
     "winner_school": "Clarion",
-    "loser": "Waldron, Tom",
+    "loser": "Tom Waldron",
     "loser_school": "Cornell",
     "result": "Dec 5-4"
   },
@@ -1639,7 +1641,7 @@ const resultData = [
     "bout": 175,
     "winner": "Eugene Harris",
     "winner_school": "Oregon",
-    "loser": "Papadatos, Dennis",
+    "loser": "Dennis Papadatos",
     "loser_school": "Hofstra",
     "result": "MD 14-5"
   },
@@ -1647,7 +1649,7 @@ const resultData = [
     "round": "ConsPrelims",
     "weight": "165",
     "bout": 176,
-    "winner": "Pennell, Jed",
+    "winner": "Jed Pennell",
     "winner_school": "Oregon State",
     "loser": "Burt Pierson",
     "loser_school": "UC Davis",
@@ -1659,7 +1661,7 @@ const resultData = [
     "bout": 177,
     "winner": "John Kopnisky",
     "winner_school": "Missouri",
-    "loser": "Hieber, Ryan",
+    "loser": "Ryan Hieber",
     "loser_school": "Ohio State",
     "result": "Dec 8-1"
   },
@@ -1669,7 +1671,7 @@ const resultData = [
     "bout": 179,
     "winner": "Pete Mielnik",
     "winner_school": "Penn State",
-    "loser": "Tyner, David",
+    "loser": "David Tyner",
     "loser_school": "Chattanooga",
     "result": "Dec 5-4"
   },
@@ -1797,7 +1799,7 @@ const resultData = [
     "round": "ConsR1",
     "weight": "125",
     "bout": 193,
-    "winner": "Navarro, Nathan",
+    "winner": "Nathan Navarro",
     "winner_school": "Oregon State",
     "loser": "Jose Leon",
     "loser_school": "Boston University",
@@ -1827,7 +1829,7 @@ const resultData = [
     "round": "ConsR1",
     "weight": "125",
     "bout": 196,
-    "winner": "McCormack, Trap",
+    "winner": "Trap McCormack",
     "winner_school": "Lock Haven",
     "loser": "Kore Sharpley",
     "loser_school": "Ohio State",
@@ -2079,7 +2081,7 @@ const resultData = [
     "bout": 222,
     "winner": "Corey Williams",
     "winner_school": "UNC Greensboro",
-    "loser": "Hart, Jeremy",
+    "loser": "Jeremy Hart",
     "loser_school": "Appalachian State",
     "result": "Dec 2-1"
   },
@@ -2549,7 +2551,7 @@ const resultData = [
     "bout": 270,
     "winner": "Tim Ortman",
     "winner_school": "Penn",
-    "loser": "Fronhofer, Carl",
+    "loser": "Carl Fronhofer",
     "loser_school": "Pittsburgh",
     "result": "Dec 4-2 SV"
   },
@@ -2569,7 +2571,7 @@ const resultData = [
     "bout": 272,
     "winner": "Steven Blackford",
     "winner_school": "Arizona State",
-    "loser": "Pennell, Jed",
+    "loser": "Jed Pennell",
     "loser_school": "Oregon State",
     "result": "MD 12-2"
   },
@@ -2589,7 +2591,7 @@ const resultData = [
     "bout": 274,
     "winner": "Ian Nelms",
     "winner_school": "CSU Bakersfield",
-    "loser": "Bonfiglio, Ryan",
+    "loser": "Ryan Bonfiglio",
     "loser_school": "Princeton",
     "result": "Dec 7-5 SV"
   },
@@ -2707,7 +2709,7 @@ const resultData = [
     "round": "ConsR1",
     "weight": "174",
     "bout": 286,
-    "winner": "Parker, Greg",
+    "winner": "Greg Parker",
     "winner_school": "Princeton",
     "loser": "Rob Anspach",
     "loser_school": "Hofstra",
@@ -3039,7 +3041,7 @@ const resultData = [
     "bout": 319,
     "winner": "Dan Bednar",
     "winner_school": "Ohio",
-    "loser": "Eynon, Greg",
+    "loser": "Greg Eynon",
     "loser_school": "Millersville",
     "result": "Dec 7-3"
   },
@@ -3267,7 +3269,7 @@ const resultData = [
     "round": "ConsR2",
     "weight": "125",
     "bout": 345,
-    "winner": "Navarro, Nathan",
+    "winner": "Nathan Navarro",
     "winner_school": "Oregon State",
     "loser": "Brent Thompson",
     "loser_school": "Kent State",
@@ -3299,7 +3301,7 @@ const resultData = [
     "bout": 348,
     "winner": "Matt Brown",
     "winner_school": "Oklahoma State",
-    "loser": "McCormack, Trap",
+    "loser": "Trap McCormack",
     "loser_school": "Lock Haven",
     "result": "Dec 4-3"
   },
@@ -3719,7 +3721,7 @@ const resultData = [
     "bout": 390,
     "winner": "Mark Becks",
     "winner_school": "Penn State",
-    "loser": "Parker, Greg",
+    "loser": "Greg Parker",
     "loser_school": "Princeton",
     "result": "Fall 0:41"
   },
@@ -4089,7 +4091,7 @@ const resultData = [
     "bout": 427,
     "winner": "Josh Moore",
     "winner_school": "Penn State",
-    "loser": "Navarro, Nathan",
+    "loser": "Nathan Navarro",
     "loser_school": "Oregon State",
     "result": "Dec 7-5"
   },
@@ -6229,7 +6231,7 @@ const resultData = [
     "bout": 1001,
     "winner": "Ben Vombaur",
     "winner_school": "Boise State",
-    "loser": "Schaefer, Greg",
+    "loser": "Greg Schaefer",
     "loser_school": "Indiana",
     "result": "Dec 3-1"
   },
@@ -6239,7 +6241,7 @@ const resultData = [
     "bout": 1003,
     "winner": "Zach Roberson",
     "winner_school": "Iowa State",
-    "loser": "Hart, Jeremy",
+    "loser": "Jeremy Hart",
     "loser_school": "Appalachian State",
     "result": "MD 13-5"
   },
@@ -6249,7 +6251,7 @@ const resultData = [
     "bout": 1005,
     "winner": "Clovis Crane",
     "winner_school": "Purdue",
-    "loser": "Boccia, P.J.",
+    "loser": "P.J. Boccia",
     "loser_school": "Appalachian State",
     "result": "Dec 8-6"
   },
@@ -6259,7 +6261,7 @@ const resultData = [
     "bout": 1006,
     "winner": "Nate Lawrenz",
     "winner_school": "Northern Iowa",
-    "loser": "Bonfiglio, Ryan",
+    "loser": "Ryan Bonfiglio",
     "loser_school": "Princeton",
     "result": "Dec 9-3"
   },
@@ -6269,7 +6271,7 @@ const resultData = [
     "bout": 1007,
     "winner": "Cassidy Shults",
     "winner_school": "Bloomsburg",
-    "loser": "Parker, Greg",
+    "loser": "Greg Parker",
     "loser_school": "Princeton",
     "result": "Dec 7-3"
   },
@@ -6279,7 +6281,7 @@ const resultData = [
     "bout": 1009,
     "winner": "Owen Elzen",
     "winner_school": "Minnesota",
-    "loser": "Eynon, Greg",
+    "loser": "Greg Eynon",
     "loser_school": "Millersville",
     "result": "MD 10-0"
   },
@@ -6289,7 +6291,7 @@ const resultData = [
     "bout": 1171,
     "winner": "Chris Williams",
     "winner_school": "Michigan State",
-    "loser": "Schaefer, Greg",
+    "loser": "Greg Schaefer",
     "loser_school": "Indiana",
     "result": "Dec 6-2"
   },
@@ -6297,7 +6299,7 @@ const resultData = [
     "round": "ConsPrelims",
     "weight": "141",
     "bout": 1173,
-    "winner": "Hart, Jeremy",
+    "winner": "Jeremy Hart",
     "winner_school": "Appalachian State",
     "loser": "Jason Mester",
     "loser_school": "Central Michigan",
@@ -6309,7 +6311,7 @@ const resultData = [
     "bout": 1175,
     "winner": "Josh Janson",
     "winner_school": "Ohio State",
-    "loser": "Boccia, P.J.",
+    "loser": "P.J. Boccia",
     "loser_school": "Appalachian State",
     "result": "MD 21-8"
   },
@@ -6317,7 +6319,7 @@ const resultData = [
     "round": "ConsPrelims",
     "weight": "165",
     "bout": 1176,
-    "winner": "Bonfiglio, Ryan",
+    "winner": "Ryan Bonfiglio",
     "winner_school": "Princeton",
     "loser": "Mark Fee",
     "loser_school": "Appalachian State",
@@ -6327,7 +6329,7 @@ const resultData = [
     "round": "ConsPrelims",
     "weight": "174",
     "bout": 1177,
-    "winner": "Parker, Greg",
+    "winner": "Greg Parker",
     "winner_school": "Princeton",
     "loser": "Steve Strange",
     "loser_school": "Cal Poly",
@@ -6337,7 +6339,7 @@ const resultData = [
     "round": "ConsPrelims",
     "weight": "197",
     "bout": 1179,
-    "winner": "Eynon, Greg",
+    "winner": "Greg Eynon",
     "winner_school": "Millersville",
     "loser": "Chael Sonnen",
     "loser_school": "Oregon",
@@ -6349,7 +6351,7 @@ const resultData = [
     "bout": 2001,
     "winner": "Jody Strittmatter",
     "winner_school": "Iowa",
-    "loser": "McCormack, Trap",
+    "loser": "Trap McCormack",
     "loser_school": "Lock Haven",
     "result": "Fall 2:44"
   },
@@ -6359,7 +6361,7 @@ const resultData = [
     "bout": 2006,
     "winner": "Nick Catone",
     "winner_school": "Rider",
-    "loser": "Fronhofer, Carl",
+    "loser": "Carl Fronhofer",
     "loser_school": "Pittsburgh",
     "result": "Dec 4-3"
   },
@@ -6367,7 +6369,7 @@ const resultData = [
     "round": "ConsPrelims",
     "weight": "125",
     "bout": 2171,
-    "winner": "Navarro, Nathan",
+    "winner": "Nathan Navarro",
     "winner_school": "Oregon State",
     "loser": "Jason Powell",
     "loser_school": "Nebraska",
@@ -6377,7 +6379,7 @@ const resultData = [
     "round": "ConsPrelims",
     "weight": "165",
     "bout": 2176,
-    "winner": "Fronhofer, Carl",
+    "winner": "Carl Fronhofer",
     "winner_school": "Pittsburgh",
     "loser": "John Clark",
     "loser_school": "Ohio State",

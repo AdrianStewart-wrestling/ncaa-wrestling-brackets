@@ -1,5 +1,7 @@
 // 2013 NCAA Division I Wrestling Championships — transcribed from the official NCAA bracket PDF (see FREEZE.md / transcription report).
 // Result text exactly as printed. School names from the year-aware school-code map (school-codes.json).
+// Dec 2026 correction: tech-fall time(s) printed by the source as "0:00" (placeholder) replaced with the time from a contemporary results
+// source: 165:521 TF-1.5 5:56 (17-2) (Michigan Athletics, "Wolverines Wrap Up Season at NCAA Championships" (Mar 22 2013): "tech. fall ... 17-2 (5:56)").
 const resultData = [
   {
     "round": "Prelims",
@@ -5209,7 +5211,7 @@ const resultData = [
     "winner_school": "Iowa State",
     "loser": "Taylor Massa",
     "loser_school": "Michigan",
-    "result": "TF-1.5 0:00 (17-2)"
+    "result": "TF-1.5 5:56 (17-2)"
   },
   {
     "round": "ConsR4",

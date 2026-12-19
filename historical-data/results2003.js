@@ -2,6 +2,8 @@
 // STRUCTURE (draw lines, seeds, wrestle-ins, byes, crossovers) and COMPLETED RESULTS: WrestlingStats 2003 compiled bracket -- ACCEPTED FALLBACK, NOT an official NCAA source.
 // Gaps/defects in the print supplied from the NCAA Records Book (official text). Bout numbers: internal keys (2010 scheme; wrestle-in k = base + 1000k), not printed.
 // Per-bout provenance: results2003-provenance.js
+// Dec 2026 correction: tech-fall time(s) printed by the source as "0:00" (placeholder) replaced with the time from a contemporary results
+// source: 184:131 TF 15-0 6:40 (NCAA News, "Cowboys rekindle winning habits for 31st wrestling crown" (Mar 31 2003)).
 const resultData = [
   {
     "round": "Prelims",
@@ -1251,7 +1253,7 @@ const resultData = [
     "winner_school": "Cornell",
     "loser": "Ryan Wilman",
     "loser_school": "West Virginia",
-    "result": "TF 15-0 0:00"
+    "result": "TF 15-0 6:40"
   },
   {
     "round": "ChampR1",

@@ -2,6 +2,8 @@
 // STRUCTURE (draw lines, seeds, wrestle-ins, byes, crossovers) and COMPLETED RESULTS: WrestlingStats 2000 compiled bracket -- ACCEPTED FALLBACK, NOT an official NCAA source.
 // Gaps/defects in the print supplied from the NCAA Records Book (official text). Bout numbers: internal keys (2010 scheme; wrestle-in k = base + 1000k), not printed.
 // Per-bout provenance: results2000-provenance.js
+// Dec 2026 correction: tech-fall time(s) printed by the source as "0:00" (placeholder) replaced with the time from a contemporary results
+// source: 141:362 TF 19-3 5:34 (NCAA 2000 Division I championship bout results as republished by Missouri Athletics (mutigers.com, Mar 17 2000), bout 651 "WBTF ... 19-3,5:34").
 const resultData = [
   {
     "round": "Prelims",
@@ -3421,7 +3423,7 @@ const resultData = [
     "winner_school": "George Mason",
     "loser": "Nick Flach",
     "loser_school": "Northern Iowa",
-    "result": "TF 19-3 0:00"
+    "result": "TF 19-3 5:34"
   },
   {
     "round": "ConsR2",
