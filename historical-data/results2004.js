@@ -2,6 +2,9 @@
 // STRUCTURE (draw lines, seeds, wrestle-ins, byes, crossovers) and COMPLETED RESULTS: WrestlingStats 2004 compiled bracket -- ACCEPTED FALLBACK, NOT an official NCAA source.
 // Gaps/defects in the print supplied from the NCAA Records Book (official text). Bout numbers: internal keys (2010 scheme; wrestle-in k = base + 1000k), not printed.
 // Per-bout provenance: results2004-provenance.js
+// Dec 2026 correction: the WrestlingStats 2004 print omits the fourth 125-lb wrestle-in (Eustice v Leon) and its consolation
+// wrestle-in (Helgeson v Leon), and prints tech-fall times as "0:00". Both bouts and the times are supplied from the NCAA News
+// (Mar 29 2004) official results; the Lee v Dowty (133) time is not printed in any source found, so it is left blank.
 const resultData = [
   {
     "round": "Prelims",
@@ -121,7 +124,7 @@ const resultData = [
     "winner_school": "CSU Bakersfield",
     "loser": "Ben Watson",
     "loser_school": "Slippery Rock",
-    "result": "TF 17-2 0:00"
+    "result": "TF 17-2 5:00"
   },
   {
     "round": "ChampR1",
@@ -641,7 +644,7 @@ const resultData = [
     "winner_school": "Illinois",
     "loser": "Ben Young",
     "loser_school": "Slippery Rock",
-    "result": "TF 16-1 0:00"
+    "result": "TF 16-1 6:19"
   },
   {
     "round": "ChampR1",
@@ -1821,7 +1824,7 @@ const resultData = [
     "winner_school": "Cornell",
     "loser": "Pat Dowty",
     "loser_school": "Eastern Illinois",
-    "result": "TF 19-4 0:00"
+    "result": "TF 19-4"
   },
   {
     "round": "ChampR2",
@@ -3361,7 +3364,7 @@ const resultData = [
     "winner_school": "Lehigh",
     "loser": "Max Meltzer",
     "loser_school": "Harvard",
-    "result": "TF 16-1 0:00"
+    "result": "TF 16-1 6:46"
   },
   {
     "round": "ConsR2",
@@ -6091,7 +6094,7 @@ const resultData = [
     "winner_school": "Nebraska",
     "loser": "Kyle Ott",
     "loser_school": "Illinois",
-    "result": "TF 17-2 0:00"
+    "result": "TF 17-2 5:32"
   },
   {
     "round": "Finals",
@@ -6295,6 +6298,16 @@ const resultData = [
   },
   {
     "round": "Prelims",
+    "weight": "125",
+    "bout": 3001,
+    "winner": "Luke Eustice",
+    "winner_school": "Iowa",
+    "loser": "Jose Leon",
+    "loser_school": "Boston University",
+    "result": "Dec 6-0"
+  },
+  {
+    "round": "Prelims",
     "weight": "141",
     "bout": 2003,
     "winner": "Cliff Moore",
@@ -6322,6 +6335,16 @@ const resultData = [
     "loser": "Tommy Schurkamp",
     "loser_school": "UC Davis",
     "result": "Dec 9-4"
+  },
+  {
+    "round": "ConsPrelims",
+    "weight": "125",
+    "bout": 3171,
+    "winner": "Chris Helgeson",
+    "winner_school": "Northern Iowa",
+    "loser": "Jose Leon",
+    "loser_school": "Boston University",
+    "result": "Dec 19-12"
   },
   {
     "round": "ConsPrelims",
